@@ -1,0 +1,11 @@
+chainlit
+langchain
+langchain-huggingface
+transformers
+torch
+accelerate
+sentencepiece
+huggingface_hub
+reportlab
+PyPDF2
+python-dotenv
